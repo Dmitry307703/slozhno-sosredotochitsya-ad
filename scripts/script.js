@@ -1,3 +1,8 @@
+/*
+  Переключение цветовых тем: применяет сохранённую тему при загрузке
+  и обновляет активную кнопку в меню.
+*/
+
 (function initTheme() {
   const theme = localStorage.getItem('theme');
   if (theme) {
